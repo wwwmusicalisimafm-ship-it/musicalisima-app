@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0c1629">
+<meta name="description" content="Musicalísima FM 97.1, emisora comunitaria del Resguardo Indígena de San Juan. La voz que nos une.">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Musicalísima">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" href="./icons/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="./icons/icon-180.png">
+<link rel="stylesheet" href="./style.css">
+<title>Musicalísima FM 97.1 · La voz que nos une</title>
+</head>
+<body>
+<div class="app">
+<header class="top">
+  <div class="brand"><img src="./icons/icon-192.png" width="46" height="46" alt=""><div><strong>Musicalísima FM</strong><small>97.1 MHz · San Juan</small></div></div>
+  <button id="install" class="icon-button install" aria-label="Instalar aplicación"><span aria-hidden="true">↓</span> Instalar</button>
+</header>
+<main>
+  <section class="hero" aria-labelledby="title">
+    <div class="glow" aria-hidden="true"></div>
+    <img class="logo" src="./icons/logo.png" alt="Musicalísima FM 97.1, La voz que nos une" width="280" height="280">
+    <div class="live-tag"><span></span> RADIO EN DIRECTO</div>
+    <h1 id="title">La voz que nos une</h1>
+    <p class="sub">Emisora comunitaria del Resguardo Indígena de San Juan, Ipiales.</p>
+  </section>
+  <section class="player" id="radio-panel" aria-label="Reproductor en vivo">
+    <div class="player-title"><div><p class="eyebrow">MUSICALÍSIMA 97.1 FM</p><h2>Escucha nuestra radio</h2></div><div class="frequency">97.1<span>FM</span></div></div>
+    <div id="waves" class="waves" aria-hidden="true"></div>
+    <div class="controls">
+      <button class="play" id="play" aria-label="Escuchar radio en vivo"><span class="play-symbol" aria-hidden="true"></span></button>
+      <div class="state"><strong id="player-state" role="status" aria-live="polite">Escuchar en vivo</strong><small id="player-note">Pulsa para sintonizar</small></div>
+    </div>
+    <div class="volume" id="volume-row"><span aria-hidden="true">♪</span><label for="volume" class="sr-only">Volumen</label><input id="volume" type="range" min="0" max="1" step="0.05" value="0.8"><button id="mute" aria-label="Silenciar sonido">Silenciar</button></div>
+    <audio id="audio" preload="none" src="https://stream.zeno.fm/a972sf9drchvv"></audio>
+  </section>
+  <section class="quick-actions" aria-label="Más opciones">
+    <button id="share" class="tile"><span class="tile-icon">↗</span><strong>Compartir</strong><small>Invita a tus amigos</small></button>
+    <a class="tile" href="https://musicalismafm.odoo.com" target="_blank" rel="noopener"><span class="tile-icon">◎</span><strong>Sitio web</strong><small>Visita la emisora</small></a>
+    <button id="about" class="tile"><span class="tile-icon">ⓘ</span><strong>Nosotros</strong><small>Conoce la radio</small></button>
+  </section>
+  <p class="feedback" id="feedback" role="status" aria-live="polite"></p>
+</main>
+<footer>Desde el Resguardo Indígena de San Juan, para nuestra gente.<br><strong>Musicalísima FM 97.1</strong></footer>
+</div>
+<dialog id="install-dialog">
+  <div class="dialog-head"><h2>Instala Musicalísima</h2><button class="close" aria-label="Cerrar">×</button></div>
+  <p>Ten la radio siempre a mano, con su icono en la pantalla de inicio.</p>
+  <div class="steps"><h3>Android</h3><ol><li>Abre este enlace en Google Chrome.</li><li>Toca el menú de tres puntos.</li><li>Selecciona <strong>Instalar aplicación</strong> y confirma.</li></ol></div>
+  <div class="steps"><h3>iPhone o iPad</h3><ol><li>Abre este enlace en Safari.</li><li>Toca el botón <strong>Compartir</strong>.</li><li>Selecciona <strong>Añadir a pantalla de inicio</strong>, activa «Abrir como app web» si aparece y pulsa Añadir.</li></ol></div>
+  <p class="tiny">La aplicación no requiere una tienda. La señal radial necesita internet.</p>
+  <button class="done">Entendido</button>
+</dialog>
+<dialog id="about-dialog">
+  <div class="dialog-head"><h2>Nuestra radio</h2><button class="close" aria-label="Cerrar">×</button></div>
+  <p>Musicalísima FM 97.1 es una emisora comunitaria del Resguardo Indígena de San Juan, al servicio de nuestra gente.</p>
+  <p>Promovemos la cultura, las tradiciones, el talento local y la participación de la comunidad, fortaleciendo nuestra identidad y abriendo los micrófonos a sus voces.</p>
+  <p><strong>Director:</strong> Gonzalo Noguera</p>
+  <p><strong>Musicalísima FM 97.1 — La voz que nos une.</strong></p>
+  <button class="done">Volver a la radio</button>
+</dialog>
+<script src="./app.js" defer></script>
+</body>
+</html>
