@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Musicalísima">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+
+<link rel="apple-touch-icon" href="./icons/icon-180.png">
+<link rel="manifest" href="./manifest.webmanifest">
+
+<title>Musicalísima FM</title>
+
+<style>
+body {
+    background: #0c1629;
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 30px 20px;
+}
+main {
+    max-width: 450px;
+    margin: auto;
+}
+img {
+    width: 210px;
+    max-width: 100%;
+}
+h1 {
+    font-size: 27px;
+}
+h2 {
+    color: #ffcc43;
+    font-size: 20px;
+}
+.instructions {
+    background: #192b45;
+    border-radius: 20px;
+    padding: 22px;
+    text-align: left;
+    line-height: 1.7;
+}
+a {
+    display: block;
+    background: #ffcc43;
+    color: #0c1629;
+    padding: 16px;
+    border-radius: 12px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 22px;
+}
+</style>
+
+<script>
+if (
+    navigator.standalone === true ||
+    window.matchMedia('(display-mode: standalone)').matches
+) {
+    window.location.replace('./index.html');
+}
+</script>
+</head>
+
+<body>
+<main>
+
+<img src="./icons/logo.png" alt="Musicalísima FM">
+
+<h1>Musicalísima FM 97.1</h1>
+<h2>La voz que nos une</h2>
+
+<div class="instructions">
+    <h2>Instalación en iPhone</h2>
+
+    <ol>
+        <li>Abre esta página directamente en Safari.</li>
+        <li>Pulsa Compartir en la barra de Safari.</li>
+        <li>Selecciona Agregar a Inicio.</li>
+        <li>Activa Abrir como app web, si aparece.</li>
+        <li>Pulsa Agregar.</li>
+    </ol>
+</div>
+
+<a href="./index.html">Escuchar Musicalísima FM</a>
+
+<p>Emisora comunitaria del Resguardo Indígena de San Juan.</p>
+
+</main>
+</body>
+</html>
