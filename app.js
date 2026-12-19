@@ -69,3 +69,21 @@ $('share').addEventListener('click',async()=>{
   }catch(e){if(e.name!=='AbortError')window.prompt('Copia el enlace de la aplicación:',url);}
 });
 if('serviceWorker' in navigator && window.isSecureContext)window.addEventListener('load',()=>{navigator.serviceWorker.register('./sw.js').catch(e=>console.warn('No se pudo registrar el modo instalable:',e));});
+const installationSteps = document.querySelectorAll(
+    '#install-dialog .steps'
+);
+
+if (/Android/i.test(navigator.userAgent)) {
+    installationSteps[1].style.display = 'none';
+} else if (isIOS) {
+    installationSteps[0].style.display = 'none';
+
+    document.getElementById('install').addEventListener(
+        'click',
+        function(event) {
+            event.stopImmediatePropagation();
+            window.location.href = './iphone.html';
+        },
+        true
+    );
+}
